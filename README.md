@@ -10,8 +10,8 @@ Standalone evolutionary robotics & morphology co-evolution built on **[JoltSim](
 ## Overview
 
 - **Truncation Genetic Algorithm (`evo.ga`):** Generation 0 starts completely random. Every generation evaluates all candidates in parallel, ranks by fitness (forward X-distance + survival bonus), keeps the **top 50% unchanged** (green), and replaces the **bottom 50%** with mutated copies + optional crossover (purple).
-- **Track 1 — Neuroevolution on `A1Walk-v0` (`evo.track1_policy`):** `VecWorld(num_envs=64)` + batched PyTorch `torch.bmm` MLP (`35 → 32 → 12`), reaching **72.6 gens/min (~18k–23k SPS)** on CPU.
-- **Track 2 — Morphology + CPG Co-Evolution (`evo.track2_morphology`):** Karl Sims–style procedural variable-topology creatures (`ArticulationDesc` / `BodyDesc` / `JointDesc`, 2–6 1/2-segment limbs) stepped in parallel across `joltsim.World()` instances via `ThreadPoolExecutor` (GIL-free), reaching **358+ gens/min (~37k–47k SPS)**.
+- **Track 1 — Neuroevolution on `A1Walk-v0` (`evo.track1_policy`):** `VecWorld(num_envs=64)` + batched PyTorch `torch.bmm` MLP (`35 → 32 → 12`), reaching **71.4 gens/min (~15.7k–23.2k SPS)** on CPU.
+- **Track 2 — Morphology + CPG Co-Evolution (`evo.track2_morphology`):** Karl Sims–style procedural variable-topology creatures (`ArticulationDesc` / `BodyDesc` / `JointDesc`, 2–6 1/2-segment limbs) stepped in parallel across `joltsim.World()` instances via `ThreadPoolExecutor` (GIL-free), reaching **400.1 gens/min (~32.1k–47.0k SPS)**.
 - **Isometric Checkered-Floor Viewer & Studio Replay (`evo.iso_viewer`, `evo.replay`):** True orthographic isometric Three.js viewer with a **Speed (`1x`–`20x`)** slider, **Steps/Gen** control, **Pause / Next Gen** buttons, plus **JoltSim Studio** (`ViewerServer`) replay.
 
 ---
@@ -31,8 +31,6 @@ source .venv/bin/activate
 pip install "joltsim[rl,ui]"
 pip install -e .
 ```
-
-*(If `joltsim` is not yet on PyPI for your platform, install it from a local JoltSim checkout first: `pip install -e "/path/to/JoltSim[rl,ui]"`.)*
 
 ---
 
