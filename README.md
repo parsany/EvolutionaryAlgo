@@ -4,7 +4,7 @@ Standalone evolutionary robotics & morphology co-evolution built on **[JoltSim](
 
 <p align="center">
   <img src="public/AI.png" alt="EvolutionaryAlgo Isometric Checkered-Floor Viewer" width="48%" />
-  <img src="public/AI0.png" alt="EvolutionaryAlgo Population Rollout" width="48%" />
+  <img src="public/AI01.png" alt="EvolutionaryAlgo Population Rollout" width="48%" />
 </p>
 
 ## Overview
