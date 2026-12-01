@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evolutionary-algo"
+version = "0.1.0"
+description = "YouTube-style truncation genetic algorithms & morphology co-evolution on JoltSim"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "torch>=2.2",
+  "gymnasium>=1.0",
+  "joltsim>=0.2.0",
+  "websockets>=13.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
