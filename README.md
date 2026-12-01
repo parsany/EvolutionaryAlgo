@@ -3,7 +3,8 @@
 Standalone evolutionary robotics & morphology co-evolution built on **[JoltSim](https://github.com/parsany/JoltSim)** (`import joltsim`, `import joltsim.envs`).
 
 <p align="center">
-  <img src="public/AI.png" alt="EvolutionaryAlgo Isometric Checkered-Floor Viewer" width="80%" />
+  <img src="public/AI.png" alt="EvolutionaryAlgo Isometric Checkered-Floor Viewer" width="48%" />
+  <img src="public/AI0.png" alt="EvolutionaryAlgo Population Rollout" width="48%" />
 </p>
 
 ## Overview
